@@ -62,9 +62,19 @@ for page in pages:
     # New techniques must appear exactly after AI and before Tzeentch on every page.
     ai_path = "/posts/techniques-ai/"
     metaphysics_path = "/posts/techniques-metaphysics-big-data-analytics/"
+    fund_path = "/projects/tzeentch-quantitative-investment-fund/"
     tzeentch_path = "/projects/tzeentch-intel/"
-    if not (0 <= projects.find(ai_path) < projects.find(metaphysics_path) < projects.find(tzeentch_path)):
-        failures.append(f"{page}: wrong AI > Metaphysics > Tzeentch menu order")
+    staff_path = "/projects/tzeentchs-staff-ai/"
+    if not (0 <= projects.find(ai_path) < projects.find(metaphysics_path) < projects.find(fund_path) < projects.find(tzeentch_path) < projects.find(staff_path)):
+        failures.append(f"{page}: wrong AI > Metaphysics > Fund > Think Tank > Staff menu order")
+    for target, labels in ((fund_path, ("Tzeentch Quantitative Investment Fund", "奸奇量化投资基金")), (tzeentch_path, ("Tzeentch Think Tank", "奸奇智库"))):
+        if projects.count(target) != 1:
+            failures.append(f"{page}: missing or duplicated project {target}")
+        for label in labels:
+            if label not in projects:
+                failures.append(f"{page}: missing project label {label}")
+    if "Tzeentch Investment & Intelligence" in projects or "奸奇投资 & 智库" in projects:
+        failures.append(f"{page}: obsolete combined Tzeentch label")
     if projects.count(metaphysics_path) != 1:
         failures.append(f"{page}: missing or duplicated metaphysics menu entry")
     for label in ("Techniques: Metaphysics & Big Data Analytics", "术：玄学术，大数据分析术"):
@@ -141,6 +151,8 @@ else:
             failures.append(f"{metaphysics_page}: section heading missing {label}")
 
 for section_name, labels in (
+    ("tzeentch-quantitative-investment-fund", ("Tzeentch Quantitative Investment Fund", "奸奇量化投资基金")),
+    ("tzeentch-intel", ("Tzeentch Think Tank", "奸奇智库")),
     ("adjutant-ai", ("Adjutant AI & Adjutant APP", "副官 AI & 副官 APP")),
     ("consigliere-ai", ("Consigliere AI & Consigliere APP", "军师 AI & 军师 APP")),
     ("mindgruad-app", ("MindGruad APP", "自持慎言 APP")),
