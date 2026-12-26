@@ -1710,6 +1710,12 @@
       "path": "content/posts/game-reviews-and-research/steam-app-395180.md",
       "source": "direct"
     },
+    "direct:4001350": {
+      "appid": "4001350",
+      "hash": "9c4cdc77361799722939e12a1b83ecb15fbb61c2a6cb74ed71cefa89924ebfb6",
+      "path": "content/posts/game-reviews-and-research/steam-app-4001350.md",
+      "source": "direct"
+    },
     "direct:400750": {
       "appid": "400750",
       "hash": "8c5ffc507913167c3099c9bce6b5057c6b778d1c546c6460c9d258fbfa235689",
@@ -2218,7 +2224,7 @@
   "source_counts": {
     "announcement": 77,
     "curator": 87,
-    "direct": 205
+    "direct": 206
   },
   "version": 4
 }
