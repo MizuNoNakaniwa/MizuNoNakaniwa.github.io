@@ -6,6 +6,12 @@ title: |-
 
 Lester Shi
 
+A Rationalist, a Bayesian, and a Consequentialist. A Student of Rationality.  
+Seeking Truth. Reducing Suffering. Doing Good Better.
+
+理性主义者，贝叶斯主义者，结果主义者。理性之道的研习者。  
+追求真相，减少苦难，让善意更有效。
+
 网络安全工程师
 
 AI自动化工程师
