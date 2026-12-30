@@ -201,7 +201,7 @@ uglyURLs = false
 
     [[menu.main]]
         pageref = "/posts/"
-        name = "My Less Important Blog 不那么重要的博客"
+        name = "My Less Important Blog 随想博客"
         weight = 3
 
     [[menu.main]]
