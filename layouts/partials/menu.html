@@ -9,7 +9,7 @@
 
         <li class="menu-item menu-item-dropdown{{ if and (eq .Section `projects`) (not (in .RelPermalink `/projects/my-whimsical-ideas/`)) }} active{{ end }}">
             <button class="menu-dropdown-toggle" type="button" aria-expanded="false" aria-controls="projects-submenu">
-                <span class="menu-item-name">Projects &amp; Thoughts 我的项目 &amp; 思考</span>
+                <span class="menu-item-name">My Projects &amp; Reflections Blog 我的项目 &amp; 思考博客</span>
                 <span class="dropdown-arrow" aria-hidden="true">▾</span>
             </button>
             <ul class="submenu" id="projects-submenu">
@@ -132,7 +132,7 @@
 
         <li class="menu-item menu-item-dropdown{{ if or (eq .Section `posts`) (in .RelPermalink `/projects/my-whimsical-ideas/`) }} active{{ end }}">
             <button class="menu-dropdown-toggle" type="button" aria-expanded="false" aria-controls="blog-submenu">
-                <span class="menu-item-name">Blog 我的博客</span>
+                <span class="menu-item-name">My Less Important Blog 不那么重要的博客</span>
                 <span class="dropdown-arrow" aria-hidden="true">▾</span>
             </button>
             <ul class="submenu" id="blog-submenu">

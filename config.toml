@@ -196,12 +196,12 @@ uglyURLs = false
 
     [[menu.main]]
         url = "#projects-submenu"
-        name = "Projects & Thoughts 我的项目 & 思考"
+        name = "My Projects & Reflections Blog 我的项目 & 思考博客"
         weight = 2
 
     [[menu.main]]
         pageref = "/posts/"
-        name = "Blog 我的博客"
+        name = "My Less Important Blog 不那么重要的博客"
         weight = 3
 
     [[menu.main]]
