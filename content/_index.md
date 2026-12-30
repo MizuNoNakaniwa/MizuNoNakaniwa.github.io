@@ -1,19 +1,13 @@
 ---
 meta: false
-title: |-
-  About
-  介绍
+title: Lester Shi
 ---
 
-<span style="display:block;text-align:center;text-indent:0">Lester Shi</span>
+<p style="font-size:1.15em;text-indent:0;text-align:left;margin:1em 0">A Rationalist, a Bayesian, and a Consequentialist. A Student of Rationality.<br>Seeking Truth. Reducing Suffering. Doing Good Better.</p>
 
-A Rationalist, a Bayesian, and a Consequentialist. A Student of Rationality.  
-Seeking Truth. Reducing Suffering. Doing Good Better.
+<p style="font-size:1.15em;text-indent:0;text-align:left;margin:1em 0">理性主义者，贝叶斯主义者，结果主义者。理性之道的研习者。<br>追求真相，减少苦难，让善意更有效。</p>
 
-理性主义者，贝叶斯主义者，结果主义者。理性之道的研习者。  
-追求真相，减少苦难，让善意更有效。
-
-<div class="profile-titles" role="list" style="display:grid;row-gap:1em;text-indent:0;text-align:left;line-height:1.55;overflow-wrap:anywhere">
+<div class="profile-titles" role="list" style="font-size:1.15em;display:grid;row-gap:1em;text-indent:0;text-align:left;line-height:1.55;overflow-wrap:anywhere">
   <div role="listitem" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(12px,3vw,32px);align-items:start"><span lang="en">Cybersecurity Engineer</span><span lang="zh-Hans">网络安全工程师</span></div>
   <div role="listitem" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(12px,3vw,32px);align-items:start"><span lang="en">AI Automation Engineer</span><span lang="zh-Hans">AI自动化工程师</span></div>
   <div role="listitem" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(12px,3vw,32px);align-items:start"><span lang="en">Psychologist</span><span lang="zh-Hans">心理学家</span></div>
