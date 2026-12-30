@@ -1,10 +1,11 @@
 ---
+meta: false
 title: |-
   About
   介绍
 ---
 
-Lester Shi
+<span style="display:block;text-align:center;text-indent:0">Lester Shi</span>
 
 A Rationalist, a Bayesian, and a Consequentialist. A Student of Rationality.  
 Seeking Truth. Reducing Suffering. Doing Good Better.
